@@ -1,0 +1,17 @@
+{
+  "name": "b24-bot",
+  "version": "1.0.0",
+  "description": "b24 test task",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest"
+  },
+  "author": "kenaye",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0",
+    "jest": "^30.0.5",
+    "node-cron": "^4.2.1"
+  }
+}
